@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oivergrant2.github.io/sitemap.xml
